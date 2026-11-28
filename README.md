@@ -1,25 +1,41 @@
-## Hi, I'm Rohit 👋
+# Hi, I'm Rohit 👋
 
-Aspiring AI/ML Researcher | Aspiring Backend Python Developer | Python • C • HTML • CSS • Git
+Aspiring Backend Python Developer | Exploring AI/ML
 
-## 🔭 What I'm working on
-- Backend Python roadmap
+- 🎓 Computer Science Polytechnic Student
+- 🌱 Learning Python, Django and SQL
+- 💻 Interested in Backend Development
+- 🎯 Improving my coding and problem-solving skills
+
+## 🛠️ Skills & Technologies
+
+![Python](https://img.shields.io/badge/Python-blue?logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-blue?logo=c)
+![HTML](https://img.shields.io/badge/HTML-orange?logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-blue?logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-orange?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-black?logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-blue?logo=visualstudiocode&logoColor=white)
+
+## 📚 Currently Learning
+
+- Python
+- Django
 - SQL
-
-## 🛠️ Tech
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+- Backend Development
 
 ## 📊 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=Rohit-Jangra4&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rohit-Jangra4&layout=compact&theme=tokyonight)
-![Streak](https://streak-stats.demolab.com/?user=Rohit-Jangra&theme=tokyonight)
-![Views](https://komarev.com/ghpvc/?username=Rohit-Jangra&style=flat-square)
 
-## 📫 Reach me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohit-jangra-906836405)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rjangra00528@gmail.com)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rohit-Jangra4&show_icons=true&theme=default)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rohit-Jangra4&layout=compact&theme=default)
+
+## 📫 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohit-jangra-906836405)
+
+[![Gmail](https://img.shields.io/badge/Gmail-red?logo=gmail&logoColor=white)](mailto:rjangra00528@gmail.com)
+
+---
+
+⭐ Thanks for visiting my profile!
