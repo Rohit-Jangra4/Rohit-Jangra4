@@ -15,10 +15,10 @@ Aspiring AI/ML Researcher | Aspiring Backend Python Developer | Python • C •
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ## 📊 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
-![Streak](https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight)
-![Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square)
+![Stats](https://github-readme-stats.vercel.app/api?username=Rohit-Jangra4&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rohit-Jangra4&layout=compact&theme=tokyonight)
+![Streak](https://streak-stats.demolab.com/?user=Rohit-Jangra&theme=tokyonight)
+![Views](https://komarev.com/ghpvc/?username=Rohit-Jangra&style=flat-square)
 
 ## 📫 Reach me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohit-jangra-906836405)
