@@ -16,7 +16,8 @@ Aspiring Backend Python Developer | Exploring AI/ML
 ![Git](https://img.shields.io/badge/Git-orange?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-black?logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-blue?logo=visualstudiocode&logoColor=white)
-[![Django](https://shields.io)](https://djangoproject.com)
+![Django](https://shields.io)
+
 
 
 ## 📚 Currently Learning
