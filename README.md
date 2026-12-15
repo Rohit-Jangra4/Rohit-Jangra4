@@ -16,7 +16,7 @@ Aspiring Backend Python Developer | Exploring AI/ML
 ![Git](https://img.shields.io/badge/Git-orange?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-black?logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-blue?logo=visualstudiocode&logoColor=white)
-[Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
+[Django](https://camo.githubusercontent.com/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f446a616e676f2d3039324532303f6c6f676f3d646a616e676f266c6f676f436f6c6f723d7768697465)
 
 
 
